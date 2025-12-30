@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hav | Portfolio</title>
-    <link rel="icon" href="./blue-circle-with-white-user_78370-4707.avif"  href="favicon.ico">
+    <link rel="icon" href="./blue-circle-with-white-user_78370-4707.avif" href="favicon.ico">
     <link rel="stylesheet" href="./src/output.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
@@ -22,7 +22,7 @@
 
 <body class="bg-white text-slate-800">
 
-    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 py-4 shadow-sm">
+    <nav class="fixed top-0 w-full bg-white/60 backdrop-blur-lg z-50 py-4 border-b border-white/30">
         <div class="max-w-6xl mx-auto flex justify-center space-x-8 font-semibold text-slate-700">
             <a href="#home" class="hover:text-blue-600 transition">Home</a>
             <a href="#about" class="hover:text-blue-600 transition">About</a>
@@ -34,18 +34,17 @@
 
     <section id="home"
         class="min-h-screen flex flex-col md:flex-row items-center justify-center px-6 pt-20 relative overflow-hidden bg-white">
+         <div class="absolute inset-0 z-0 pointer-events-none">
+    <div class="absolute top-40 left-[90%] w-8 h-8 bg-blue-500 rounded-full opacity-80"></div>
 
-        <div class="absolute top-10 left-10 w-32 h-32 bg-blue-100 rounded-full opacity-60 -z-10"></div>
-        <div class="absolute top-40 left-[40%] w-8 h-8 bg-blue-500 rounded-full opacity-80 -z-10"></div>
-        <div class="absolute top-[10%] right-[10%] w-48 h-48 bg-blue-100 rounded-full opacity-40 -z-10"></div>
-        <div class="absolute bottom-[20%] right-[5%] w-64 h-64 bg-rose-100 rounded-full opacity-70 -z-10"></div>
-        <div class="absolute bottom-10 left-[15%] w-6 h-6 bg-blue-400 rounded-full -z-10"></div>
+  </div>
 
-        <div class="max-w-6xl w-full mx-auto flex flex-col md:flex-row items-center justify-between " data-aos="fade-right">
+        <div class="max-w-6xl w-full mx-auto flex flex-col md:flex-row items-center justify-between "
+            data-aos="fade-right">
             <div class="md:w-1/2 text-center md:text-left z-10">
                 <p class="text-gray-300 text-xl font-medium mb-1">Hello</p>
                 <h1 class="text-7xl font-bold text-[#1e293b] leading-tight">
-                    I am <span class="text-[#F4C5BF]">Hav</span>.
+                    I am <span class="text-[#CDE4F4]">Hav</span>.
                 </h1>
                 <p class="text-3xl font-bold text-[#1e293b] mt-4 tracking-tight">
                     Front-end Developer
@@ -78,14 +77,17 @@
                     <div class="absolute -top-10 -right-20 w-full h-full bg-[#F4C5BF] rounded-full opacity-30 -z-10">
                     </div>
 
-                   <div class="absolute -bottom-20 -right-8  w-full h-full bg-[#253883] rounded-full opacity-30 -z-20">
-                   </div>
+                    <div class="absolute -bottom-20 -right-8  w-full h-full bg-[#253883] rounded-full opacity-30 -z-20">
+                    </div>
+
+                    <div class="absolute -bottom-50 -left-130 w-full h-full bg-pink-500 rounded-full opacity-30 -z-20">
+                    </div>
                 </div>
             </div>
         </div>
 
         <div class="absolute bottom-8 left-1/2 -translate-x-1/2">
-            <a href="#about" class="text-[#1e293b] hover:translate-y-2 transition-transform duration-300 inline-block">
+            <a href="#about" class="text-[#CDE4F4] hover:translate-y-2 transition-transform duration-300 inline-block">
                 <svg xmlns="https://www.colorhexa.com/f4bfc5.png" class="h-10 w-10" fill="none" viewBox="0 0 24 24"
                     stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
@@ -107,56 +109,80 @@
                 thoughtful design and modern web technologies.</p>
             <div class="flex space-x-4">
                 <button
-                    class="px-8 py-3 bg-[#F4C5BF] text-white rounded-full font-bold shadow-lg hover:bg-[#CDE4F4] transition" data-aos="zoom-out-right">RESUME</button>
+                    class="px-8 py-3 bg-[#F4C5BF] text-white rounded-full font-bold shadow-lg hover:bg-[#CDE4F4] transition"
+                    data-aos="zoom-out-right">RESUME</button>
                 <button
-                    class="px-8 py-3 border-2 border-pink-100 rounded-full font-bold hover:bg-[#F4C5BF] hover:text-white transition" data-aos="zoom-out-left">PROJECTS</button>
+                    class="px-8 py-3 border-2 border-pink-100 rounded-full font-bold hover:bg-[#F4C5BF] hover:text-white transition"
+                    data-aos="zoom-out-left">PROJECTS</button>
             </div>
         </div>
     </section>
 
     <section id="skills" class="py-24 px-6 bg-gray-50">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
-            <div class="w-full md:w-1/2 space-y-6" data-aos="fade-up"  data-aos-duration="3000">
+            <div class="w-full md:w-1/2 space-y-6" data-aos="fade-up" data-aos-duration="3000">
                 <div>
                     <div class="flex justify-between mb-2 font-semibold text-slate-600">
-                        <span>HTML</span><span>70%</span></div>
+                        <span>HTML</span><span>80%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 h-2 rounded-full">
+                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-2 font-semibold text-slate-600"><span>CSS</span><span>60%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 h-2 rounded-full">
+                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 60%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-2 font-semibold text-slate-600">
+                        <span>Bootstrap</span><span>62%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 h-2 rounded-full">
+                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 62%"></div>
+                    </div>
+                </div>
+                 <div>
+                    <div class="flex justify-between mb-2 font-semibold text-slate-600">
+                        <span>Tailwind CSS</span><span>60%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 h-2 rounded-full">
+                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 60%"></div>
+                    </div>
+                </div>
+
+                                <div>
+                    <div class="flex justify-between mb-2 font-semibold text-slate-600">
+                        <span>JavaScript</span><span>40%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 h-2 rounded-full">
+                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 40%"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="flex justify-between mb-2 font-semibold text-slate-600">
+                        <span>Java</span><span>70%</span>
+                    </div>
                     <div class="w-full bg-gray-200 h-2 rounded-full">
                         <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 70%"></div>
                     </div>
                 </div>
                 <div>
-                    <div class="flex justify-between mb-2 font-semibold text-slate-600"><span>CSS</span><span>55%</span>
+                    <div class="flex justify-between mb-2 font-semibold text-slate-600"><span>SQL</span><span>30%</span>
                     </div>
                     <div class="w-full bg-gray-200 h-2 rounded-full">
-                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 55%"></div>
+                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 30%"></div>
                     </div>
                 </div>
                 <div>
                     <div class="flex justify-between mb-2 font-semibold text-slate-600">
-                        <span>Bootstrap</span><span>40%</span></div>
-                    <div class="w-full bg-gray-200 h-2 rounded-full">
-                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 40%"></div>
-                    </div>
-                </div>
-                <div>
-                    <div class="flex justify-between mb-2 font-semibold text-slate-600">
-                        <span>Java</span><span>75%</span></div>
-                    <div class="w-full bg-gray-200 h-2 rounded-full">
-                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 75%"></div>
-                    </div>
-                </div>
-                <div>
-                    <div class="flex justify-between mb-2 font-semibold text-slate-600"><span>SQL</span><span>35%</span>
+                        <span>Docker</span><span>10%</span>
                     </div>
                     <div class="w-full bg-gray-200 h-2 rounded-full">
-                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 35%"></div>
-                    </div>
-                </div>
-                <div>
-                    <div class="flex justify-between mb-2 font-semibold text-slate-600">
-                        <span>Docker</span><span>15%</span></div>
-                    <div class="w-full bg-gray-200 h-2 rounded-full">
-                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 15%"></div>
+                        <div class="bg-[#F4C5BF] h-2 rounded-full" style="width: 10%"></div>
                     </div>
                 </div>
             </div>
@@ -168,20 +194,21 @@
     </section>
 
     <section id="contact" class="py-24 px-6 max-w-6xl mx-auto">
-        <div class="text-center mb-16"  data-aos="fade-up"  data-aos-duration="1000">
+        <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="1000">
             <h2 class="text-5xl font-bold text-slate-900 mb-2">Contact Me</h2>
             <div class="w-24 h-2 bg-[#F4C5BF] mx-auto mb-6 rounded"></div>
             <p class="text-gray-500">Have a project in mind or want to collaborate? Feel free to reach out!</p>
         </div>
 
-        <div class="flex flex-col md:flex-row gap-16" data-aos="fade-down" data-aos-easing="linear"  data-aos-duration="1000">
+        <div class="flex flex-col md:flex-row gap-16" data-aos="fade-down" data-aos-easing="linear"
+            data-aos-duration="1000">
             <div class="md:w-1/3 space-y-8">
                 <div class="flex items-center space-x-4">
                     <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-lg"><i
                             class="fas fa-envelope"></i></div>
                     <div>
                         <p class="text-gray-400 text-sm">Email</p>
-                        <p class="font-semibold">choeurnleanghuot@gmail.com</p>
+                        <p class="font-semibold">havho3665@gmail.com</p>
                     </div>
                 </div>
                 <div class="flex items-center space-x-4">
@@ -189,15 +216,15 @@
                             class="fas fa-phone"></i></div>
                     <div>
                         <p class="text-gray-400 text-sm">Phone</p>
-                        <p class="font-semibold">+(855)885854926</p>
+                        <p class="font-semibold">+(855)81853465</p>
                     </div>
                 </div>
                 <div class="flex items-center space-x-4">
-                    <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-lg"><i
+                    <div class="w-12 h-12  bg-blue-100 text-blue-600 flex items-center justify-center rounded-lg"><i
                             class="fas fa-location-dot"></i></div>
                     <div>
                         <p class="text-gray-400 text-sm">Location</p>
-                        <p class="font-semibold">Stueng Mean Chey, Phnom Penh</p>
+                        <p class="font-semibold">Sen sok, Phnom Penh</p>
                     </div>
                 </div>
                 <div class="pt-6">
@@ -244,8 +271,8 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-  AOS.init();
-</script>
+        AOS.init();
+    </script>
 
 </body>
 
